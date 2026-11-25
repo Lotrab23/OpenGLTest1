@@ -19,6 +19,7 @@
 #include "imgui/imgui_impl_opengl3.h"
 
 #include "Scenes/SceneClearColor.h"
+#include "Scenes/ThreeCubes.h"
 
 int main(void)
 {
@@ -56,13 +57,12 @@ int main(void)
         ImGui::StyleColorsDark();
         
         
-        Scenes::SceneClearColor scene;
+        Scenes::ThreeCubes scene(renderer);
         while (!glfwWindowShouldClose(window))
         {
             renderer.Clear();
             
-             
-            scene.OnUpdate(0.0f);
+            scene.OnUpdate(0.16f);
             scene.OnRender();
         
             
@@ -74,7 +74,6 @@ int main(void)
             scene.OnImGuiRender();
             ImGui::Render();
             ImGui_ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
-            
             
             
             glfwSwapBuffers(window);

@@ -1,4 +1,6 @@
 ﻿#pragma once
+#include "imgui/imgui.h"
+#include "SceneManager.h"
 namespace Scenes
 {
     class Scene
@@ -9,7 +11,8 @@ namespace Scenes
         
         virtual void OnUpdate(float deltaTime) {};
         virtual void OnRender() {};
-        virtual void OnImGuiRender() {};
+        virtual void OnImGuiRender() {if (ImGui::Button("Return")) {}};
+    private:
     };
 
 }

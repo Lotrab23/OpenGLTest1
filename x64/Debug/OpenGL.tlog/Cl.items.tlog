@@ -1,8 +1,12 @@
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\main.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\main.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Renderer.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\Renderer.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Scenes\SceneClearColor.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\SceneClearColor.obj
+D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Scenes\SceneManager.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\SceneManager.obj
+D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Scenes\ThreeCubes.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\ThreeCubes.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Shader.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\Shader.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Texture.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\Texture.obj
+D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Vendor\glm\detail\glm.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\glm.obj
+D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Vendor\glm\glm.cppm;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\glm.cppm.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Vendor\imgui\imgui.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\imgui.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Vendor\imgui\imgui_demo.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\imgui_demo.obj
 D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\Src\Vendor\imgui\imgui_draw.cpp;D:\Programming\vs\OpenGL Test1\OpenGL\OpenGL\x64\Debug\imgui_draw.obj

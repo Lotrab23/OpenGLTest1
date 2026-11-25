@@ -155,8 +155,12 @@
     </ClCompile>
     <ClCompile Include="Src\Renderer.cpp" />
     <ClCompile Include="Src\Scenes\SceneClearColor.cpp" />
+    <ClCompile Include="Src\Scenes\SceneManager.cpp" />
+    <ClCompile Include="Src\Scenes\ThreeCubes.cpp" />
     <ClCompile Include="Src\Shader.cpp" />
     <ClCompile Include="Src\Texture.cpp" />
+    <ClCompile Include="Src\Vendor\glm\detail\glm.cpp" />
+    <ClCompile Include="Src\Vendor\glm\glm.cppm" />
     <ClCompile Include="Src\Vendor\imgui\imgui.cpp" />
     <ClCompile Include="Src\Vendor\imgui\imgui_demo.cpp" />
     <ClCompile Include="Src\Vendor\imgui\imgui_draw.cpp" />
@@ -174,6 +178,8 @@
     <ClInclude Include="Src\Renderer.h" />
     <ClInclude Include="Src\Scenes\Scene.h" />
     <ClInclude Include="Src\Scenes\SceneClearColor.h" />
+    <ClInclude Include="Src\Scenes\SceneManager.h" />
+    <ClInclude Include="Src\Scenes\ThreeCubes.h" />
     <ClInclude Include="Src\Shader.h" />
     <ClInclude Include="Src\Texture.h" />
     <ClInclude Include="Src\Vendor\glm\common.hpp" />
