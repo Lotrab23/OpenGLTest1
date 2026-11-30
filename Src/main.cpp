@@ -17,8 +17,11 @@
 #include "imgui/imgui.h"
 #include "imgui/imgui_impl_glfw.h"
 #include "imgui/imgui_impl_opengl3.h"
+#include "imgui/imgui_internal.h"
 
 #include "Scenes/SceneClearColor.h"
+#include "Scenes/SceneManager.h"
+#include "Scenes/ThreeCubes.h"
 
 int main(void)
 {
@@ -40,7 +43,7 @@ int main(void)
     glfwMakeContextCurrent(window);
     glfwSwapInterval(1);
 
-    
+    //Scenes::SceneManager scene;
     if (glewInit() != GLEW_OK) std::cout << "fish" << std::endl;
     std::cout << glGetString(GL_VERSION) << std::endl;
     {
@@ -54,15 +57,14 @@ int main(void)
         ImGui_ImplOpenGL3_Init();
         ImGui_ImplGlfw_InitForOpenGL(window, true);
         ImGui::StyleColorsDark();
-        
-        
-        Scenes::SceneClearColor scene;
+
+
+        Scenes::SceneManager scene;
+        scene.SetRenderer(&renderer);
         while (!glfwWindowShouldClose(window))
         {
             renderer.Clear();
-            
-             
-            scene.OnUpdate(0.0f);
+            scene.OnUpdate(0.16f);
             scene.OnRender();
         
             
@@ -74,7 +76,6 @@ int main(void)
             scene.OnImGuiRender();
             ImGui::Render();
             ImGui_ImplOpenGL3_RenderDrawData(ImGui::GetDrawData());
-            
             
             
             glfwSwapBuffers(window);
