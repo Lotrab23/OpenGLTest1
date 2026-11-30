@@ -154,6 +154,7 @@
     <ClCompile Include="Src\main.cpp">
     </ClCompile>
     <ClCompile Include="Src\Renderer.cpp" />
+    <ClCompile Include="Src\Scenes\Circle.cpp" />
     <ClCompile Include="Src\Scenes\SceneClearColor.cpp" />
     <ClCompile Include="Src\Scenes\SceneManager.cpp" />
     <ClCompile Include="Src\Scenes\ThreeCubes.cpp" />
@@ -176,6 +177,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Src\Renderer.h" />
+    <ClInclude Include="Src\Scenes\Circle.h" />
     <ClInclude Include="Src\Scenes\Scene.h" />
     <ClInclude Include="Src\Scenes\SceneClearColor.h" />
     <ClInclude Include="Src\Scenes\SceneManager.h" />

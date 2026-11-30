@@ -10,7 +10,7 @@
 #include "glm/gtc/type_ptr.hpp"
 #include "imgui/imgui.h"
 
-Scenes::ThreeCubes::ThreeCubes(Renderer renderer, bool colored) : colored(colored), shader("Res/Shaders/Basic.shader"),ib(indices, sizeof(indices) / sizeof(unsigned int)), renderer(renderer), texture("Res/Textures/Toto.png")
+Scenes::ThreeCubes::ThreeCubes(Renderer renderer) : shader("Res/Shaders/Basic.shader"),ib(indices, sizeof(indices) / sizeof(unsigned int)), renderer(renderer), texture("Res/Textures/Toto.png")
 {
     VertexBuffer vb(position, sizeof(position));
     VertexBufferLayout layout;

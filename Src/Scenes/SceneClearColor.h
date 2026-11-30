@@ -11,6 +11,7 @@ namespace Scenes
         void  OnUpdate(float deltaTime) override;
         void  OnRender() override;
         void  OnImGuiRender() override;
+        void Close() override;
     private:
         float m_ClearColor[4];
     };

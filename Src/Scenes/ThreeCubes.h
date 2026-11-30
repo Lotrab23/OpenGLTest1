@@ -13,7 +13,7 @@ namespace Scenes
     class ThreeCubes : public Scene
     {
     public:
-        ThreeCubes(Renderer renderer, bool colored = false);
+        ThreeCubes(Renderer renderer);
         ~ThreeCubes();
         
         void OnImGuiRender() override;

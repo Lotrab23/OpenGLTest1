@@ -8,6 +8,7 @@ Scenes::SceneClearColor::SceneClearColor() : m_ClearColor(0.2f, 0.3f, 0.8f, 1.0f
 
 Scenes::SceneClearColor::~SceneClearColor()
 {
+    
 }
 
 void Scenes::SceneClearColor::OnUpdate(float deltaTime)
@@ -27,5 +28,12 @@ void Scenes::SceneClearColor::OnImGuiRender()
 {
     Scene::OnImGuiRender();
     ImGui::ColorEdit4("Clear Color", m_ClearColor);
+}
+
+void Scenes::SceneClearColor::Close()
+{
+    Scene::Close();
+    GLCall(glClearColor(0.f, 0.f, 0.f, 1.f));
+    GLCall(glClear(GL_COLOR_BUFFER_BIT));
 }
     
